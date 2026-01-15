@@ -1,6 +1,6 @@
 ### Olá! Me chamo joão Tumiski
 
-- 🔭 Trabalho no setor de tecnologias de Indexa Ltda
+- 🔭 Trabalho no setor de tecnologias
 - 💬 Contate-me no email: joaotumiski@gmail.com
 
 <div>
