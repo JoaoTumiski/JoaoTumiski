@@ -1,6 +1,6 @@
 ### Olá! Me chamo joão Tumiski
 
-- 🔭 Trabalho no setor de tecnologias
+- 🔭 Criado @Vexos Technology 
 - 💬 Contate-me no email: joaotumiski@gmail.com
 
 <div>
@@ -17,7 +17,7 @@
   <img align="center" alt="jao-php" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg">
   <img align="center" alt="jao-Kotlin" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-plain-wordmark.svg">
   <img align="center" alt="jao-Kotlin" height="40" width="50" src= "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-plain-wordmark.svg">
-  <img align="right" alt="Jao-pic" height="150" style="border-radius:50px;" src="https://firebasestorage.googleapis.com/v0/b/o-role-cafc7.appspot.com/o/imagem_2025-04-22_083412114.png?alt=media&token=7bda85a6-3638-41f4-a94a-b9493689902f">
+  <img align="right" alt="Jao-pic" height="150" style="border-radius:50;" src="https://firebasestorage.googleapis.com/v0/b/o-role-cafc7.appspot.com/o/imagem_2025-04-22_083412114.png?alt=media&token=7bda85a6-3638-41f4-a94a-b9493689902f">
 </div>
 
 ##
