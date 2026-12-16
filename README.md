@@ -1,6 +1,5 @@
 ### Olá! Me chamo joão Tumiski
 
-- 🔭 Criador @Vexos Technology 
 - 💬 Contate-me no email: joaotumiski@gmail.com
 
 <div>
